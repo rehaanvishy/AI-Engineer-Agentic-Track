@@ -19,7 +19,11 @@ These are learning goals, not a claim that the projects are already implemented 
 
 ## Current contents
 
-- [`Week 1 Foundations/1_lab1.ipynb`](Week%201%20Foundations/1_lab1.ipynb) — the first foundations lab notebook.
+<!-- CONTENTS:START -->
+- [`Week 1 Foundations/1_lab1.ipynb`](Week%201%20Foundations/1_lab1.ipynb)
+<!-- CONTENTS:END -->
+
+This list is updated automatically when content is pushed to the `main` branch.
 
 ## Course context
 
