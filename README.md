@@ -21,6 +21,7 @@ These are learning goals, not a claim that the projects are already implemented 
 
 <!-- CONTENTS:START -->
 - [`Week 1 Foundations/1_lab1.ipynb`](Week%201%20Foundations/1_lab1.ipynb)
+- [`Week 1 Foundations/2_lab2.ipynb`](Week%201%20Foundations/2_lab2.ipynb)
 <!-- CONTENTS:END -->
 
 This list is updated automatically when content is pushed to the `main` branch.
